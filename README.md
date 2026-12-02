@@ -5,7 +5,7 @@
 <h3>An AI closet organizer that plans outfits from your own wardrobe, the weather and the occasion</h3>
 
 <p>
-  <img src="https://img.shields.io/badge/Platform-iPhone-000000?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="Platform" /> <img src="https://img.shields.io/badge/Platform-iPad-000000?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="Platform" /> <img src="https://img.shields.io/badge/Stack-React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=000000" alt="Stack" /> <img src="https://img.shields.io/badge/Stack-AI%20+%20Vision-6E40C9?style=for-the-badge" alt="Stack" /> <img src="https://img.shields.io/badge/Status-iOS%20build%20ready-F9A825?style=for-the-badge" alt="Status" />
+  <img src="https://img.shields.io/badge/Platform-iPhone-000000?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="Platform" /> <img src="https://img.shields.io/badge/Platform-iPad-000000?style=for-the-badge&logo=apple&logoColor=FFFFFF" alt="Platform" /> <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=FFFFFF" alt="Platform" /> <img src="https://img.shields.io/badge/Stack-React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=000000" alt="Stack" /> <img src="https://img.shields.io/badge/Stack-AI%20+%20Vision-6E40C9?style=for-the-badge" alt="Stack" /> <img src="https://img.shields.io/badge/Status-iOS%20build%20ready-F9A825?style=for-the-badge" alt="Status" /> <img src="https://img.shields.io/badge/Status-Android%20coming%20soon-F9A825?style=for-the-badge" alt="Status" />
 </p>
 
 <p align="center"><img src="screenshots/01.webp" height="340" alt="Vest AI app screenshot" /></p>
@@ -25,10 +25,10 @@ Vest AI turns the clothes you already own into outfits you will actually wear. Y
 
 | | |
 |:--|:--|
-| **Platforms** | iPhone · iPad |
-| **Stack** | React Native · AI model integration (vision + LLM) · Cloudflare · Liquid Glass UI |
+| **Platforms** | iPhone · iPad · Android |
+| **Stack** | React Native · AI model integration (vision + LLM) · Cloudflare · Liquid Glass UI · ML Kit · Open-Meteo · Google Sign-In / Drive · RevenueCat |
 | **Audience** | Global, English-first |
-| **Availability** | Website live; iOS listing not yet public |
+| **Availability** | Website live; iOS listing not yet public; Android coming soon to Google Play |
 
 ## Why it exists
 
@@ -36,7 +36,7 @@ The premise is that a closet app is only useful if it removes the daily decision
 
 ## What I built
 
-I built the app independently in React Native: wardrobe capture and cataloguing, the AI and vision workflows that categorise pieces and match style, the recommendation flow that maps weather and occasion onto owned pieces, weekly planning with per-piece rest periods, the wear calendar, the Outfit Studio canvas, and the marketing site.
+I built the app independently in React Native: wardrobe capture and cataloguing, the AI and vision workflows that categorise pieces and match style, the recommendation flow that maps weather and occasion onto owned pieces, weekly planning with per-piece rest periods, the wear calendar, the Outfit Studio canvas, and the marketing site. I also built the Android port from the same codebase, with its platform-specific pieces: on-device ML Kit cutout, Open-Meteo weather, Google sign-in and Google Drive sync.
 
 ## Features
 
@@ -46,6 +46,10 @@ I built the app independently in React Native: wardrobe capture and cataloguing,
 - **Rest periods.** Set how many days a piece should rest before it is scheduled again.
 - **Wear calendar.** A record of what you wore and when, so planning starts from real history.
 - **Outfit Studio.** Build and save looks by hand when you want to decide yourself.
+
+## Android
+
+Vest AI runs on Android too, from the same React Native codebase. The platform-specific pieces are kept separate per platform: the background cutout runs on-device with Apple Vision on iPhone and ML Kit on Android; weather comes from Apple Weather on iPhone and Open-Meteo on Android; sign-in is Apple ID on iPhone, with Google sign-in available on both platforms; sync is iCloud on iPhone and Google Drive on Android, and signing in with Google keeps one wardrobe across iPhone and Android. Purchases on Android go through RevenueCat and Google Play billing. Google sign-in and Google Drive sync are also available on iPhone now, alongside Apple sign-in and iCloud, which stay exactly as they are. Android is coming soon to Google Play — it is not on the store yet.
 
 ## Screenshots
 
@@ -61,7 +65,7 @@ I built the app independently in React Native: wardrobe capture and cataloguing,
 
 ## Status
 
-The iOS build is ready and the product website is live. The App Store listing is not public yet, so the website is the place to see it today.
+The iOS build is ready and the product website is live. The App Store listing is not public yet, so the website is the place to see it today. The Android port is built from the same codebase and is coming soon to Google Play — it is not on the store yet.
 
 ## Source code
 
