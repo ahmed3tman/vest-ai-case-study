@@ -28,7 +28,7 @@ Vest AI turns the clothes you already own into outfits you will actually wear. Y
 | **Platforms** | iPhone · iPad · Android |
 | **Stack** | React Native · AI model integration (vision + LLM) · Cloudflare · Liquid Glass UI · ML Kit · Open-Meteo · Google Sign-In / Drive · RevenueCat |
 | **Audience** | Global, English-first |
-| **Availability** | Website live; iOS listing not yet public; Android coming soon to Google Play |
+| **Availability** | Website live; iPhone and iPad live on the App Store; Android coming soon to Google Play |
 
 ## Why it exists
 
@@ -65,7 +65,7 @@ Vest AI runs on Android too, from the same React Native codebase. The platform-s
 
 ## Status
 
-The iOS build is ready and the product website is live. The App Store listing is not public yet, so the website is the place to see it today. The Android port is built from the same codebase and is coming soon to Google Play — it is not on the store yet.
+The iOS app is live on the App Store and the product website is live. The Android port is built from the same codebase and is coming soon to Google Play — it is not on the store yet.
 
 ## Source code
 
